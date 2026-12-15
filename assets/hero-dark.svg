@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">Tejas Patil</title>
+  <desc id="d">Software engineer: agent infrastructure, blockchain runtimes, distributed systems.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1216"/><stop offset="1" stop-color="#1a1f27"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/></pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0.45" stop-color="#5b9dff" stop-opacity="0"/><stop offset="1" stop-color="#5b9dff" stop-opacity="0.9"/></linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <rect x="64" y="64" width="4" height="172" fill="#5b9dff"/>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="92" y="132" font-size="60" font-weight="700" fill="#f2f5f9" letter-spacing="-1">Tejas Patil</text>
+    <text x="92" y="176" font-size="24" fill="#f2f5f9">Agent infrastructure &#183; Blockchain runtimes &#183; Distributed systems</text>
+    <text x="92" y="212" font-size="17" fill="#9aa6b6">Rust &#183; Go &#183; Python &#183; TypeScript</text>
+  </g>
+  <g stroke="url(#fade)" stroke-width="1.5" fill="none">
+    <path d="M760 210 L850 130 L950 180 L1040 90 L1130 150"/>
+    <path d="M850 130 L930 60 L1040 90"/>
+    <path d="M950 180 L1010 250 L1130 150"/>
+  </g>
+  <g fill="#0f1216" stroke="#5b9dff" stroke-width="2">
+    <circle cx="850" cy="130" r="7"/><circle cx="950" cy="180" r="7"/><circle cx="1040" cy="90" r="9"/>
+    <circle cx="1130" cy="150" r="7"/><circle cx="930" cy="60" r="5"/><circle cx="1010" cy="250" r="5"/>
+  </g>
+  <circle cx="1040" cy="90" r="3.5" fill="#5b9dff"/>
+</svg>
